@@ -1,0 +1,18 @@
+AI & SaaS Dashboard Line Icons — License
+Copyright (c) 2026 Ryota Clouds Nexus. All rights reserved.
+
+You MAY:
+- Use these icons in unlimited personal and commercial projects (websites,
+  apps, dashboards, presentations, client work).
+- Modify size and color to fit your project.
+- No attribution required.
+
+You MAY NOT:
+- Resell, redistribute, sublicense, or give away the icons themselves,
+  in whole or in part, whether modified or not.
+- Include the icons in an icon pack, UI kit, template, or theme that is
+  sold or distributed to others.
+- Claim the icons as your own work.
+
+For template/UI-kit redistribution rights, contact Ryota Clouds Nexus
+for an extended license.
